@@ -1,0 +1,44 @@
+JARVIS — Assistente pessoal para Windows
+======================================
+
+COMO INICIAR
+1. Abra a pasta JARVIS e dê dois cliques em "Iniciar JARVIS.cmd".
+2. A interface abre no navegador padrão. Mantenha a janela do JARVIS aberta.
+3. Para encerrar, feche a janela do JARVIS ou pressione Ctrl+C nela.
+
+É necessário Node.js 18 ou superior. O computador usado para criar esta versão
+já possui Node.js. Em outro computador, instale a versão LTS em nodejs.org.
+Não é necessário instalar pacotes adicionais nem fornecer chave de API.
+
+COMANDOS
+Digite na caixa de conversa ou clique no microfone e fale em português.
+Exemplos
+  Abra a calculadora
+  Abra o bloco de notas
+  Abra os arquivos
+  Abra as configurações
+  Abra o navegador
+  Pesquise sobre astronomia
+  Que horas são?
+  Qual é a data de hoje?
+  Quanto é 25 vezes 4?
+  O que é uma estrela de nêutrons?
+  Ajuda
+
+VOZ E INTERNET
+O microfone só é ativado ao clicar. Permita o acesso quando o navegador pedir.
+O reconhecimento depende do navegador e pode exigir internet e enviar áudio
+ao serviço de reconhecimento dele. Chrome e Edge podem oferecer suporte.
+As respostas faladas podem ser desligadas na interface.
+
+Perguntas gerais consultam a Wikipédia em português pela internet. O texto
+da pergunta é enviado à Wikipédia. Pesquisas explícitas abrem o Google.
+Esta versão usa respostas de busca e comandos locais. Ela não inclui um
+modelo de IA conversacional e pode não responder bem a perguntas complexas.
+Se a consulta falhar, a interface oferece um link de pesquisa.
+
+SEGURANÇA
+O servidor escuta apenas no próprio computador e aceita comandos de programas
+pré-definidos. Não executa comandos de terminal escritos na conversa.
+O comando "Abra o terminal" solicita a abertura do Windows Terminal, se instalado.
+Não há histórico salvo pelo JARVIS. A conversa é apagada ao recarregar a página.
